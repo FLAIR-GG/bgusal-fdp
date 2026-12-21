@@ -99,7 +99,7 @@ this:service-iucn a dcat:DataService ;
 
 this:service-sparql a dcat:DataService ;
     dcterms:accessRights this:access-open ;
-    dcterms:description "The BGUSAL Germplasm SPARQL endpoint to query JBO related to collection passport data" ;
+    dcterms:description "The BGUSAL Germplasm SPARQL endpoint to query BGUSAL related to collection passport data" ;
     dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-sparql" ;
     dcterms:issued "2025-02-21T12:44:20.692198+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;

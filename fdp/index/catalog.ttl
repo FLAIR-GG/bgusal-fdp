@@ -1,31 +1,73 @@
-@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+# Migrated on 2026-12-21 from the bank's reference-implementation FDP at https://bgusal.linkeddata.systems
+# by convert_bank.py. Each resource keeps its old IRI as a dcterms:identifier.
+
+@prefix : <https://flair-gg.github.io/bgusal-fdp/fdp/index/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
-@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
-@prefix fdp:     <https://w3id.org/fdp/fdp-o#> .
-@prefix r3d:     <http://www.re3data.org/schema/3-0#> .
-@prefix ldp:     <http://www.w3.org/ns/ldp#> .
-@prefix pim:     <http://www.w3.org/2000/10/swap/pim/doc#> .
-@prefix :        <https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/index/> .
+@prefix ejp: <https://w3id.org/ejp-rd/vocabulary#> .
+@prefix fdp: <https://w3id.org/fdp/fdp-o#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ldp: <http://www.w3.org/ns/ldp#> .
+@prefix pim: <http://www.w3.org/2000/10/swap/pim/doc#> .
+@prefix r3d: <http://www.re3data.org/schema/3-0#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/index/>
-    a fdp:MetadataService, r3d:Repository ;
-    dcterms:title "Bgusal FDP — index"@en ;
-    dcterms:description "Index of this FAIR Data Point. Each sub-catalog describes one resource and lists every way to obtain it: native portal and APIs, bulk files, cloud buckets and copies in aggregators."@en ;
-    dcterms:publisher :publisher-curator ;
-    # Both addresses identify this FDP: the canonical IRI and the website that serves it (with text/turtle).
-    dcterms:identifier "https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/index/" ,
-        "https://flair-gg.github.io/bgusal-fdp/" ;
-    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
-    dcat:landingPage <https://flair-gg.github.io/bgusal-fdp/> ;
+: a r3d:Repository,
+        fdp:FAIRDataPoint,
+        fdp:MetadataService ;
+    dcterms:accessRights :access-rights ;
+    dcterms:description """El Instituto Hispano-Luso de Investigaciones Agrarias (CIALE), es la sede del primer Banco de Germoplasma dedicado a la conservación y gestión de semillas pertenecientes a especies de flora en peligro de extinción en Castilla y León, así como la primera sede a nivel nacional en la conservación de esporas y micelio de hongos de interés.
+
+El Banco de Germoplasma de la Universidad de Salamanca creado en 2007 y gestionado por el Grupo de Palinología y Conservación Vegetal, bajo la dirección del Dr. José Sánchez Sánchez, es un instrumento dinámico, ya que conserva material vivo fundamentalmente vegetal, pero también material fúngico como esporas y micelio de hongos, requiriendo estudios previos no sólo de protocolos de viabilidad y germinación, sino también de variabilidad genética.
+
+
+El carácter activo de este Banco se ve reflejado en un trabajo continuo con este material vivo, siendo preciso conocer cómo poder gestionarlo dentro de un contexto más amplio que abarca el conocimiento de la biodiversidad de cada especie mediante trabajos de campo y análisis de Biología Molecular, de los que no hay muchos estudios previos al tratarse de especies vegetales amenazadas y de hongos.
+
+En el CIALE, contamos con dos salas y un laboratorio dedicados al Banco de Germoplasma, donde se desarrollan, tanto la fase de preparación de las muestras (limpieza, tamizado, deshidratación, pesado, germinación, etc.) como la de conservación (donde mantenemos las accesiones conservadas en cámaras frigoríficas a diferentes temperaturas).
+
+Además, se dispone de instalaciones adecuadas para la realización de ensayos de viabilidad y de los diferentes estudios encaminados a discriminar la diversidad genética de las accesiones incorporadas, junto a la obtención de planta viva en invernadero, de cara a posibles reintroducciones.
+
+
+----- 
+The Hispano Luso Institute for Agricultural Research (CIALE) is the headquarters of the first seedBank dedicated to the conservation and management of seeds belonging to threatened flora species in Castilla y León, besides being the first national institution that preserves spores and fungal mycelium of interest.
+
+The seedBank of the University of Salamanca, created in 2007 and managed by the Group of Palynology and Plant Conservation, under the guidance of Professor PhD. José Sánchez Sánchez, is a dynamic instrument, since it preserves not only living plant material, but also fungal material as spores and mycelium, requiring previous studies of viability/germination and genetic variability.
+
+The active nature of the seedBank is reflected in a continuous work with this living material, which require a knowledge of its management within a broader context that includes previous studies of each specie biodiversity in terms of field work and mollecular biology analysis, which are not so abundant when taking into consideration threatened flora and fungi.
+
+In the CIALE we have two rooms and a laboratory dedicated to the seedBank, one for preparing the material collected (cleaning, sieving, dehydration, weighing, germination, etc.) and the other for seed conservation (where we keep the accessions in cold rooms at different temperatures).
+
+Furthermore, adequate facilities are available for carrying out feasibility tests and different studies in order to discriminate the genetic diversity of the incorporated accessions, together with the obtaining of living plant in the greenhouse, for possible reintroductions.
+""" ;
+    dcterms:hasPart :contributors.ttl ;
+    dcterms:identifier "https://bgusal.linkeddata.systems",
+        "https://flair-gg.github.io/bgusal-fdp/",
+        "https://flair-gg.github.io/bgusal-fdp/fdp/index/" ;
+    dcterms:issued "2025-01-09T14:39:35.527784+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
+    dcterms:modified "2026-11-25T10:03:46.691179+00:00"^^xsd:dateTime ;
+    dcterms:publisher :publisher ;
+    dcterms:title "Banco de Germoplasma de la Universidad de Salamanca" ;
     pim:persistencePolicy <https://github.com/FLAIR-GG/bgusal-fdp/blob/main/PERSISTENCE.md> ;
-    dcterms:modified "2026-11-09"^^xsd:date ;
-    dcterms:hasPart <https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/index/contributors.ttl> ;
-    # The catalog documents themselves, for clients that follow LDP containment.
-    ldp:contains
-        <https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/wikidata-fdp/catalog.ttl> ;
-    fdp:hasCatalog
-        <https://raw.githubusercontent.com/FLAIR-GG/bgusal-fdp/main/fdp/wikidata-fdp/catalog.ttl#catalog> .
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:keyword "Administrative",
+        "Germplasm",
+        "Location" ;
+    dcat:landingPage <https://flair-gg.github.io/bgusal-fdp/> ;
+    dcat:theme vcard:Location,
+        <https://herculescrue.github.io/ROH/roh/#Administrative> ;
+    ldp:contains <https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl> ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable ;
+    fdp:hasCatalog <https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#catalog> ;
+    fdp:metadataCatalog <https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#catalog> .
 
-:publisher-curator a foaf:Person ; foaf:name "markwilkinson" ; foaf:homepage <https://github.com/markwilkinson> .
+:access-rights a dcterms:RightsStatement ;
+    dcterms:description "This resource has no access restriction" .
+
+:publisher a foaf:Agent ;
+    foaf:name "Mark D. Wilkinson and Santiago Moreno-Vázquez" .
+

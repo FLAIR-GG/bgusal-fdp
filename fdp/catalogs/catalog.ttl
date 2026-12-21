@@ -1,0 +1,188 @@
+# Migrated on 2026-12-21 from the bank's reference-implementation FDP at https://bgusal.linkeddata.systems
+# by convert_bank.py.
+
+@prefix am: <https://flair-gg.github.io/bgusal-fdp/fdp/vocab/access-methods.ttl#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edam: <http://edamontology.org/> .
+@prefix ejp: <https://w3id.org/ejp-rd/vocabulary#> .
+@prefix flair: <https://w3id.org/flair-gg-app/flair-gg-application-ontology.owl#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix schema: <https://schema.org/> .
+@prefix this: <https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl> foaf:primaryTopic this:catalog .
+
+this:catalog a dcat:Catalog ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "Descriptions of the collections of germplasm available at the BGUSAL" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#catalog" ;
+    dcterms:issued "2025-02-21T11:16:22.871026+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
+    dcterms:modified "2026-11-25T10:03:46.551892+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "Mark D. Wilkinson and Santiago Moreno-Vázquez" ] ;
+    dcterms:title "Germplasm Bank Collections" ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:dataset this:dataset ;
+    dcat:keyword "Germplasm" ;
+    dcat:landingPage <https://bancodegermoplasma.usal.es/web/> ;
+    dcat:theme schema:catalog ;
+    dcat:themeTaxonomy <https://list.worldfloraonline.org/wfo-0000039917>,
+        <https://list.worldfloraonline.org/wfo-0000366730>,
+        <https://list.worldfloraonline.org/wfo-0000425619>,
+        <https://list.worldfloraonline.org/wfo-0000459512>,
+        <https://list.worldfloraonline.org/wfo-0000539438>,
+        <https://list.worldfloraonline.org/wfo-0000553429>,
+        <https://list.worldfloraonline.org/wfo-0000593897>,
+        <https://list.worldfloraonline.org/wfo-0000765004>,
+        <https://list.worldfloraonline.org/wfo-0001238637>,
+        <https://list.worldfloraonline.org/wfo-0001348353> ;
+    dcat:version "1.0" ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable .
+
+this:distribution-sparql a dcat:Distribution ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "How to get it: send SPARQL 1.1 queries to https://bgusal.linkeddata.systems/repositories/germplasm. The bank's REST lookups are listed as further access services. The SPARQL distribution of the BGUSAL Germplasm data to query BGUSAL related to collection passport data" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#distribution-sparql" ;
+    dcterms:issued "2025-02-21T12:01:40.263727+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0> ;
+    dcterms:modified "2026-11-24T15:46:29.089913+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "Mark D. Wilkinson and Santiago Moreno-Vázquez" ] ;
+    dcterms:title "BGUSAL Germplasm SPARQL distribution" ;
+    dcterms:type am:sparql-endpoint ;
+    dcat:accessService this:service-iucn,
+        this:service-sparql,
+        this:service-species-location ;
+    dcat:accessURL <https://bgusal.linkeddata.systems/repositories/germplasm> ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:keyword "SPARQL" ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/sparql-results+json> ;
+    dcat:theme edam:format_3790 ;
+    ejp:personalData "false" .
+
+this:service-iucn a dcat:DataService ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "Looks up the species in the germplasm bank that are at-risk (IUCN categories \"Vulnerable\", \"Endangered\", \"Critically endangered\")" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-iucn" ;
+    dcterms:issued "2025-04-23T13:33:56.346488+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
+    dcterms:modified "2025-04-23T13:48:34.610784+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "Wilkinson Lab" ] ;
+    dcterms:title "IUCN Risk Categorization Lookup" ;
+    dcterms:type flair:IUCN_categorization ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:endpointDescription <https://bgusal.linkeddata.systems/api-local/swagger> ;
+    dcat:endpointURL <https://bgusal.linkeddata.systems/api-local/IUCN_categories> ;
+    dcat:keyword "Endangerment",
+        "IUCN",
+        "at-risk species",
+        "endangered" ;
+    dcat:landingPage <https://bgusal.linkeddata.systems/api-local/#/IUCN_categories/get_IUCN_categories> ;
+    dcat:servesDataset this:dataset ;
+    dcat:theme <http://purl.obolibrary.org/obo/OMIT_0026696>,
+        <http://purl.obolibrary.org/obo/VBO_0300016>,
+        flair:IUCN_categorization ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable .
+
+this:service-sparql a dcat:DataService ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "The BGUSAL Germplasm SPARQL endpoint to query JBO related to collection passport data" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-sparql" ;
+    dcterms:issued "2025-02-21T12:44:20.692198+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <https://creativecommons.org/licenses/by-nc/4.0> ;
+    dcterms:modified "2026-11-24T15:46:28.926028+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "Mark D. Wilkinson and Santiago Moreno-Vázquez" ] ;
+    dcterms:title "BGUSAL Germplasm SPARQL Endpoint" ;
+    dcterms:type edam:format_3790 ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:endpointDescription <https://wilkinsonlab.github.io/FLAIR-GG/VP/interfaces/bgusal-germplasm-sparql.yaml> ;
+    dcat:endpointURL <https://bgusal.linkeddata.systems/repositories/germplasm> ;
+    dcat:keyword "Germplasm",
+        "SPARQL" ;
+    dcat:servesDataset this:dataset ;
+    dcat:theme edam:format_3790 ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable .
+
+this:service-species-location a dcat:DataService ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "Looks up the coordinates of all collecting sites for a specific species name in a germplasm bank. Compatible with GBIF and World Flora Online names." ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-species-location" ;
+    dcterms:issued "2025-09-29T15:12:13.918532+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <http://purl.org/NET/rdflicense/cc-by4.0.ttl> ;
+    dcterms:modified "2026-08-06T10:52:41.386617+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "Wilkinson Lab" ] ;
+    dcterms:title "Collecting Site Coordinates by Species Name Lookup" ;
+    dcterms:type flair:Coordinates_by_species ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:endpointDescription <https://bgusal.linkeddata.systems/api-local/swagger> ;
+    dcat:endpointURL <https://bgusal.linkeddata.systems/api-local/species_location> ;
+    dcat:keyword "Collecting site",
+        "Coordinates" ;
+    dcat:landingPage this:dataset ;
+    dcat:servesDataset this:dataset ;
+    dcat:theme <http://semanticscience.org/resource/SIO_000071>,
+        flair:Coordinates_by_species ;
+    dcat:version "1.0.0" ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable .
+
+this:dataset a dcat:Dataset ;
+    dcterms:accessRights this:access-open ;
+    dcterms:description "Metadata snapshot of BGUSAL taken in February 2025" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#dataset" ;
+    dcterms:issued "2025-02-21T11:21:37.747692+00:00"^^xsd:dateTime ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
+    dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
+    dcterms:modified "2026-11-24T15:46:29.185626+00:00"^^xsd:dateTime ;
+    dcterms:publisher [ a foaf:Agent ;
+            foaf:name "FLAIR-GG Project" ] ;
+    dcterms:title "BGUSAL February 2025" ;
+    dcat:contactPoint [ a vcard:Agent ;
+            vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
+    dcat:distribution this:distribution-sparql ;
+    dcat:keyword "Antirrhinum molle subsp. lopesianum",
+        "Astragalus devesae",
+        "Centaurium chloodes subsp. somedanum",
+        "Damasonium alisma",
+        "Iberodes brassicifolia",
+        "Jonopsidium savianum",
+        "Lythrum flexuosum",
+        "Santolina semidentata",
+        "Thymelaea broteriana",
+        "Veronica micrantha" ;
+    dcat:theme <https://list.worldfloraonline.org/wfo-0000039917>,
+        <https://list.worldfloraonline.org/wfo-0000366730>,
+        <https://list.worldfloraonline.org/wfo-0000425619>,
+        <https://list.worldfloraonline.org/wfo-0000459512>,
+        <https://list.worldfloraonline.org/wfo-0000539438>,
+        <https://list.worldfloraonline.org/wfo-0000553429>,
+        <https://list.worldfloraonline.org/wfo-0000593897>,
+        <https://list.worldfloraonline.org/wfo-0000765004>,
+        <https://list.worldfloraonline.org/wfo-0001238637>,
+        <https://list.worldfloraonline.org/wfo-0001348353> ;
+    ejp:personalData "false" ;
+    ejp:vpConnection ejp:VPDiscoverable .
+
+this:access-open a dcterms:RightsStatement ;
+    dcterms:description "This resource has no access restriction" .
+

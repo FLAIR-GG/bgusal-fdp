@@ -1,5 +1,5 @@
 # Migrated on 2026-12-21 from the bank's reference-implementation FDP at https://bgusal.linkeddata.systems
-# by convert_bank.py. Each resource keeps its old IRI as a dcterms:identifier.
+# by convert_bank.py.
 
 @prefix : <https://flair-gg.github.io/bgusal-fdp/fdp/index/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -41,8 +41,7 @@ In the CIALE we have two rooms and a laboratory dedicated to the seedBank, one f
 Furthermore, adequate facilities are available for carrying out feasibility tests and different studies in order to discriminate the genetic diversity of the incorporated accessions, together with the obtaining of living plant in the greenhouse, for possible reintroductions.
 """ ;
     dcterms:hasPart :contributors.ttl ;
-    dcterms:identifier "https://bgusal.linkeddata.systems",
-        "https://flair-gg.github.io/bgusal-fdp/",
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/",
         "https://flair-gg.github.io/bgusal-fdp/fdp/index/" ;
     dcterms:issued "2025-01-09T14:39:35.527784+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;

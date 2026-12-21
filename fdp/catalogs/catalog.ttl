@@ -1,5 +1,5 @@
 # Migrated on 2026-12-21 from the bank's reference-implementation FDP at https://bgusal.linkeddata.systems
-# by convert_bank.py. Each resource keeps its old IRI as a dcterms:identifier.
+# by convert_bank.py.
 
 @prefix am: <https://flair-gg.github.io/bgusal-fdp/fdp/vocab/access-methods.ttl#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -18,8 +18,7 @@
 this:catalog a dcat:Catalog ;
     dcterms:accessRights this:access-open ;
     dcterms:description "Descriptions of the collections of germplasm available at the BGUSAL" ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/catalog/b978d5dc-98e5-4a9c-87a3-a48ca40c6a53",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#catalog" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#catalog" ;
     dcterms:issued "2025-02-21T11:16:22.871026+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
@@ -49,9 +48,8 @@ this:catalog a dcat:Catalog ;
 
 this:distribution-sparql a dcat:Distribution ;
     dcterms:accessRights this:access-open ;
-    dcterms:description "How to get it: send SPARQL 1.1 queries to https://bgusal.linkeddata.systems/repositories/germplasm. The bank's REST lookups are listed as further access services. The SPARQL distribution of the BGUSAL Germplasm data to query JBO related to collection passport data" ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/distribution/d7451b5c-3540-48cf-b14b-cb267201a592",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#distribution-sparql" ;
+    dcterms:description "How to get it: send SPARQL 1.1 queries to https://bgusal.linkeddata.systems/repositories/germplasm. The bank's REST lookups are listed as further access services. The SPARQL distribution of the BGUSAL Germplasm data to query BGUSAL related to collection passport data" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#distribution-sparql" ;
     dcterms:issued "2025-02-21T12:01:40.263727+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0> ;
@@ -74,8 +72,7 @@ this:distribution-sparql a dcat:Distribution ;
 this:service-iucn a dcat:DataService ;
     dcterms:accessRights this:access-open ;
     dcterms:description "Looks up the species in the germplasm bank that are at-risk (IUCN categories \"Vulnerable\", \"Endangered\", \"Critically endangered\")" ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/dataservice/0491672b-731c-4157-a5c4-102de6361765",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-iucn" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-iucn" ;
     dcterms:issued "2025-04-23T13:33:56.346488+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
@@ -103,8 +100,7 @@ this:service-iucn a dcat:DataService ;
 this:service-sparql a dcat:DataService ;
     dcterms:accessRights this:access-open ;
     dcterms:description "The BGUSAL Germplasm SPARQL endpoint to query JBO related to collection passport data" ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/dataservice/d892c9c5-dac8-4918-b19f-5488027b173b",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-sparql" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-sparql" ;
     dcterms:issued "2025-02-21T12:44:20.692198+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/licenses/by-nc/4.0> ;
@@ -127,8 +123,7 @@ this:service-sparql a dcat:DataService ;
 this:service-species-location a dcat:DataService ;
     dcterms:accessRights this:access-open ;
     dcterms:description "Looks up the coordinates of all collecting sites for a specific species name in a germplasm bank. Compatible with GBIF and World Flora Online names." ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/dataservice/85700d43-0ba1-4507-b4c7-e22a4a183f5f",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-species-location" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#service-species-location" ;
     dcterms:issued "2025-09-29T15:12:13.918532+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://purl.org/NET/rdflicense/cc-by4.0.ttl> ;
@@ -154,8 +149,7 @@ this:service-species-location a dcat:DataService ;
 this:dataset a dcat:Dataset ;
     dcterms:accessRights this:access-open ;
     dcterms:description "Metadata snapshot of BGUSAL taken in February 2025" ;
-    dcterms:identifier "https://bgusal.linkeddata.systems/dataset/77ec2c66-c885-48a6-8ece-fb3f27e4e084",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#dataset" ;
+    dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/fdp/catalogs/catalog.ttl#dataset" ;
     dcterms:issued "2025-02-21T11:21:37.747692+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
@@ -186,7 +180,7 @@ this:dataset a dcat:Dataset ;
         <https://list.worldfloraonline.org/wfo-0000765004>,
         <https://list.worldfloraonline.org/wfo-0001238637>,
         <https://list.worldfloraonline.org/wfo-0001348353> ;
-    ejp:personalData "true" ;
+    ejp:personalData "false" ;
     ejp:vpConnection ejp:VPDiscoverable .
 
 this:access-open a dcterms:RightsStatement ;

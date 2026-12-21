@@ -85,7 +85,7 @@ this:service-iucn a dcat:DataService ;
             vcard:url <https://bancodegermoplasma.usal.es/web/contacto> ] ;
     dcat:endpointDescription <https://bgusal.linkeddata.systems/api-local/swagger> ;
     dcat:endpointURL <https://bgusal.linkeddata.systems/api-local/IUCN_categories> ;
-    dcat:keyword "Endangement",
+    dcat:keyword "Endangerment",
         "IUCN",
         "at-risk species",
         "endangered" ;

@@ -1,7 +1,7 @@
 # Migrated on 2026-12-21 from the bank's reference-implementation FDP at https://bgusal.linkeddata.systems
-# by convert_bank.py.
+# by FLAIR-GG/scripts/fdp_to_lean_fdp.py.
 
-@prefix : <https://flair-gg.github.io/bgusal-fdp/fdp/index/> .
+@prefix : <https://flair-gg.github.io/bgusal-fdp/fdp/index/catalog.ttl#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix ejp: <https://w3id.org/ejp-rd/vocabulary#> .
@@ -13,7 +13,7 @@
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-: a r3d:Repository,
+:fdp a r3d:Repository,
         fdp:FAIRDataPoint,
         fdp:MetadataService ;
     dcterms:accessRights :access-rights ;
@@ -40,9 +40,9 @@ In the CIALE we have two rooms and a laboratory dedicated to the seedBank, one f
 
 Furthermore, adequate facilities are available for carrying out feasibility tests and different studies in order to discriminate the genetic diversity of the incorporated accessions, together with the obtaining of living plant in the greenhouse, for possible reintroductions.
 """ ;
-    dcterms:hasPart :contributors.ttl ;
+    dcterms:hasPart <https://flair-gg.github.io/bgusal-fdp/fdp/index/contributors.ttl> ;
     dcterms:identifier "https://flair-gg.github.io/bgusal-fdp/",
-        "https://flair-gg.github.io/bgusal-fdp/fdp/index/" ;
+        "https://flair-gg.github.io/bgusal-fdp/fdp/index/catalog.ttl#fdp" ;
     dcterms:issued "2025-01-09T14:39:35.527784+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
